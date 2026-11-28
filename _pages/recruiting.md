@@ -28,7 +28,7 @@ author_profile: true
 * Each Ph.D. student will be provided with H200/RTX Pro 6000 servers
 
 ## Graduate application deadlines
-* For Fall admission: February 15.
+* For Fall admission: February 15 for first-round consideration.
 * For Spring admission: October 1 (for all applicants).
 * There is no strict minimum threshold for TOEFL or GRE scores. Starting fall 2021, GRE scores are optional.
   
