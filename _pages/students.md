@@ -66,5 +66,5 @@ author_profile: true
 * Hehai Lin, 2024-2025, Undergraduate @ SYU ([ACL 2025 Findings](https://aclanthology.org/2025.findings-acl.331.pdf)) → PhD @ HKUST
 * Yumeng Wang, 2024-2025, Undergraduate @ HKUST ([NAACL 2025 Findings]((https://aclanthology.org/2025.findings-naacl.152.pdf)) → PhD @ UIUC
 * Priya Pitre, 2024-2025, MS Student @ VT → PhD @ VT
-* Hongyi Liu, 2023-2024, Undergraduate @ SJTU ([NAACL 2025 Main](https://aclanthology.org/2024.naacl-long.1.pdf))) → PhD @ University of Wisconsin-Madison
+* Hongyi Liu, 2023-2024, Undergraduate @ SJTU ([NAACL 2024 Main](https://aclanthology.org/2024.naacl-long.1.pdf))) → PhD @ University of Wisconsin-Madison
 * and more
