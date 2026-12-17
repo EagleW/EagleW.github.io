@@ -39,6 +39,8 @@ I'm happy to collaborate and answer questions about my research.
 
 # Recent News
 
+* Dec 17, 2026: One paper accepted to ICLR 2026! Congrats to all the students and collaborators.
+
 * Oct 27, 2026: Excited to deliver an invited tutorial for the Canadian Consortium on [Agentic AI for Health Science Discovery (AID4HS)](https://aid4hs.ca/) , in Jan 2027!
 
 * Sept 8, 2026: One paper accepted to AACL-IJCNLP 2026! Congrats to all the students and collaborators.
@@ -61,21 +63,21 @@ I'm happy to collaborate and answer questions about my research.
 
 * Nov 7, 2025: We received Google Cloud credits for our research! Thanks to Google Cloud Research Credits Program.
 
-* Aug 20, 2025: Three paper accepted to EMNLP 2025! Congrats to all the students and collaborators.
-
-* Jul 4, 2025: We will organize the [Scaling Environments for Agents (SEA)](https://sea-workshop.github.io/) at NeurIPS 2025, in San Diego, in Dec 2025!
-
-* Jun 6, 2025: We will present a tutorial on [Towards a Human-AI Collaborative Medical Research Lifecycle: A Pilot Study](https://sites.google.com/view/amia2025tutorialai4medical/) at AMIA 2025 in Atlanta, GA, in Nov 2025!
-
-* May 15, 2025: One paper accepted to ACL 2025! Congrats to all the students and collaborators.
-
-* Apr 11, 2025: We will organize the [VISTA: Visionary Innovation in Standards and Technology of GenAI](https://vista-genai.github.io/) at [ICDM 2025](https://www3.cs.stonybrook.edu/~icdm2025/index.html) in Washington DC, in Nov 2025!
-
-* Jan 12, 2025: One paper accepted to NAACL 2025! Congrats to all the students and collaborators.
-
 <details>
 <summary><b>Load More</b></summary>
 <ul style="PADDING-LEFT: 12px;padding-left: 40px;">
+
+  <li> Aug 20, 2025: Three papers accepted to EMNLP 2025! Congrats to all the students and collaborators.
+
+  <li> Jul 4, 2025: We will organize the <a href="https://sea-workshop.github.io/">Scaling Environments for Agents (SEA)</a> workshop at NeurIPS 2025 in San Diego, in Dec 2025!
+
+  <li> Jun 6, 2025: We will present a tutorial on <a href="https://sites.google.com/view/amia2025tutorialai4medical/">Towards a Human-AI Collaborative Medical Research Lifecycle: A Pilot Study</a> at AMIA 2025 in Atlanta, GA, in Nov 2025!
+
+  <li> May 15, 2025: One paper accepted to ACL 2025! Congrats to all the students and collaborators.
+
+  <li> Apr 11, 2025: We will organize the <a href="https://vista-genai.github.io/">VISTA: Visionary Innovation in Standards and Technology of GenAI</a> workshop at <a href="https://www3.cs.stonybrook.edu/~icdm2025/index.html">ICDM 2025</a> in Washington, DC, in Nov 2025!
+
+  <li> Jan 12, 2025: One paper accepted to NAACL 2025! Congrats to all the students and collaborators.
 
   <li> Dec 11, 2024: Excited to give an invited talk, <i>AI4Scientist: Accelerating and Democratizing Scientific Research Lifecycle</i> at <a href="https://sites.utexas.edu/cosmic-horizons/">The Cosmic Horizons: AI-Powered Insights into the Universe</a> conference, organized by <a href="https://www.cosmicai.org/">NSF-Simons AI Institute for Cosmic Origins (CosmicAI)</a>, in May 2025!
 

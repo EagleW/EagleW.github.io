@@ -8,6 +8,11 @@ For the full publication list, see [[Google Scholar Profile](https://scholar.goo
 
 \* indicates authors with equal contributions.
 
+### 2027
+
+**[Consistency-Driven Co-Evolution for Self-Supervised Cross-Representation Learning](https://openreview.net/forum?id=xEivtipBlw)** <br>
+Xuehang Guo, Pengyuan Li, Tom Hope, Tirthankar Ghosal, Manling Li, **Qingyun Wang**. in **ICLR 2027** <br>
+
 ### 2026
 
 **[Exploring Agentic Multimodal Large Language Models: A Survey for AIScientists](https://aclanthology.org/2026.aacl-long.52/)** <br>
